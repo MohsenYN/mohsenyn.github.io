@@ -291,7 +291,7 @@ accent_image: /assets/img/LabNews.png
     The event provided an opportunity to explore current research across the breeding program, including new dry bean lines, disease resistance, genomic research, high-throughput phenotyping, canning quality, sensory evaluation, and the growing use of artificial intelligence in plant breeding.
     <br><br>
 
-    Graduate students also presented their research directly in the field. Aashvi Patel discussed genomic mapping for anthracnose resistance, Philip Lorenc presented work using phenomics to study anthracnose resistance, Leah Chin introduced research connecting sensory information, canning quality, and AI, and Katherine Chinchilla Hidalgo shared work using AI-based phenotyping to investigate disease responses in adzuki bean.
+    Graduate students also presented their research directly in the field. Aashvi Patel discussed genomic mapping for anthracnose resistance, Philip Lorenc presented work using phenomics to study anthracnose resistance, and Katherine Chinchilla Hidalgo shared work using AI-based phenotyping to investigate disease responses in adzuki bean.
     <br><br>
 
     One of the major research milestones shared during the Open House was the program’s first dry bean cross designed with the support of Hybrid AI, demonstrating how computational tools can begin contributing to breeding decisions from the earliest stages of the breeding pipeline.
@@ -433,28 +433,23 @@ accent_image: /assets/img/LabNews.png
 
 <article class="news-item" aria-labelledby="news-2026-04-15">
   <h2 class="news-date" id="news-2026-04-15">April 15, 2026</h2>
-  <p><strong>Welcoming New Students to the Dry Bean Breeding & Computational Biology Lab</strong><br>
-    April has brought another wave of fresh energy and excitement into the Dry Bean Breeding & Computational Biology Lab at the University of Guelph. The team is very happy to welcome two outstanding new students whose unique backgrounds, experiences, and research interests are helping expand the lab’s growing activities in computational biology, food science, and agricultural innovation.
+  <p><strong>Welcoming a New Student to the Dry Bean Breeding & Computational Biology Lab</strong><br>
+    April has brought another wave of fresh energy and excitement into the Dry Bean Breeding & Computational Biology Lab at the University of Guelph. The team is very happy to welcome an outstanding new student whose unique background, experience, and research interests are helping expand the lab’s growing activities in computational biology, food science, and agricultural innovation.
     <br><br>
-    The lab is excited to welcome Leah Chin, who joins the team as a Master’s student. Leah completed her undergraduate studies at the University of Guelph, where she discovered a strong passion for plant agriculture and research. During her studies, she became increasingly interested in the important role beans play across different cultures around the world, not only as a nutritious and affordable food source, but also as an important part of sustainable food systems. That curiosity and passion naturally led her to join the lab.
-    <br><br>
-    Leah’s research focuses on combining artificial intelligence with sensory panel evaluations to better understand canning quality traits in dry beans. Her work aims to bridge food science, consumer perception, and AI driven analysis to support the development of improved dry bean varieties for the food industry. Outside of research, Leah enjoys collecting art and music, discussing movies, exploring new restaurants, and spending time with her rescue dog, Plum, at the dog park.
-    <br><br>
-    The lab also warmly welcomes Indhu Ayyappan, who joins as a Master’s intern working on projects connected with the Canadian Food Inspection Agency. Indhu is currently studying Bioinformatics at the University of Guelph and brings a strong interdisciplinary background in Biological Engineering and Biotechnology. Her previous experience and interests focus on understanding bacteria, antimicrobial resistance, and gene movement between microbial populations.
+    The lab warmly welcomes Indhu Ayyappan, who joins as a Master’s intern working on projects connected with the Canadian Food Inspection Agency. Indhu is currently studying Bioinformatics at the University of Guelph and brings a strong interdisciplinary background in Biological Engineering and Biotechnology. Her previous experience and interests focus on understanding bacteria, antimicrobial resistance, and gene movement between microbial populations.
     <br><br>
     In the lab, Indhu is contributing to research focused on E. coli and other food related bacteria using genomic and computational approaches. Her work supports broader efforts to better understand food safety and microbial systems through modern bioinformatics tools. Outside of academics and research, Indhu enjoys reading and spending time with her two cats, Tobi and Freya.
     <br><br>
-    Welcoming new students is always one of the most exciting parts of the year for the lab. Every student brings new ideas, perspectives, curiosity, and energy that help shape the collaborative environment within the team. The lab looks forward to supporting Leah and Indhu as they continue to grow as researchers and contribute to exciting new discoveries and innovations.
+    Welcoming new students is always one of the most exciting parts of the year for the lab. Every student brings new ideas, perspectives, curiosity, and energy that help shape the collaborative environment within the team. The lab looks forward to supporting Indhu as she continues to grow as a researcher and contributes to exciting new discoveries and innovations.
     <br><br>
-    Please join us in giving Leah and Indhu a very warm welcome to the team. The Dry Bean Breeding & Computational Biology Lab is excited for the journey ahead and grateful to have them as part of the group.
+    Please join us in giving Indhu a very warm welcome to the team. The Dry Bean Breeding & Computational Biology Lab is excited for the journey ahead and grateful to have her as part of the group.
     <br><br>
-    Welcome to the lab, Leah and Indhu. We are very happy to have you with us.
+    Welcome to the lab, Indhu. We are very happy to have you with us.
     <br><br>
     <a href="https://www.uogbeans.com" target="_blank" rel="noopener noreferrer">www.uogbeans.com</a>
   </p>
 
   <figure>
-    <img src="/assets/img/team/Leah_Chin.jpeg" alt="Leah Chin" loading="lazy">
     <img src="/assets/img/team/Indhu_Ayyappan.jpg" alt="Indhu Ayyappan" loading="lazy">
   </figure>
 </article>
